@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+input {
+    outline: none !important;
+}
+
+input:focus {
+    outline: none !important;
+}
+
+/* .toast-container {
+    transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+    transform: translateY(100%);
+    opacity: 0;
+    pointer-events: none;
+} */
+
+.toast-container.show {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+}
